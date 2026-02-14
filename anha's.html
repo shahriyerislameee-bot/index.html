@@ -1,0 +1,155 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Anha ❤️</title>
+    <style>
+        :root {
+            --primary-pink: #ff4d6d;
+            --soft-pink: #fff0f3;
+            --deep-red: #c9184a;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--soft-pink);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            text-align: center;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 500px;
+            padding: 20px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+
+        .hidden { display: none !important; }
+
+        h1 { color: var(--deep-red); }
+        p { color: #555; line-height: 1.6; }
+
+        .btn {
+            padding: 12px 25px;
+            margin: 10px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-yes { background-color: var(--primary-pink); color: white; }
+        .btn-no { background-color: #ccc; color: white; }
+        .btn-yes:hover { transform: scale(1.1); background-color: var(--deep-red); }
+
+        .bouquet-img { width: 200px; margin: 20px 0; }
+        
+        .memory-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        .memory-grid img, .memory-grid video {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .love-letter {
+            text-align: left;
+            padding: 20px;
+            background: #fffafa;
+            border-left: 5px solid var(--primary-pink);
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="section1" class="container">
+        <h1 id="main-heading">Anha, will you be my Valentine? 🌹</h1>
+        <div id="ask-buttons">
+            <button class="btn btn-yes" onclick="showSection(2)">Yes!</button>
+            <button class="btn btn-no" onclick="tryAgain()">No</button>
+        </div>
+    </div>
+
+    <div id="section2" class="container hidden">
+        <h1>Yay! ❤️</h1>
+        <p>I have a special gift for you, Anha...</p>
+        <button class="btn btn-yes" onclick="showSection(3)">Open It 🎁</button>
+    </div>
+
+    <div id="section3" class="container hidden">
+        <img src="https://cdn-icons-png.flaticon.com/512/3504/3504818.png" alt="Bouquet" class="bouquet-img">
+        <h2>You are the best gift ever!</h2>
+        <p>"I can't imagine my life without you. You bring so much color to my world, just like these flowers."</p>
+        <button class="btn btn-yes" onclick="showSection(4)">Click Me ❤️</button>
+    </div>
+
+    <div id="section4" class="container hidden">
+        <h1>Our Memories 📸</h1>
+        <div class="memory-grid">
+            <img src="https://i.postimg.cc/qvs2Ks6t/Whats_App_Image_2026_02_14_at_5_41_15_PM.jpg" alt="Memory 1">
+            <img src="https://i.postimg.cc/6prCZr48/Whats_App_Image_2026_02_14_at_5_41_15_PM_(1).jpg" alt="Memory 2">
+            <img src="https://i.postimg.cc/P5W1DWvp/Whats_App_Image_2026_02_14_at_5_41_16_PM.jpg" alt="Memory 3">
+        <img src="https://i.postimg.cc/CxGb8Gnn/Whats_App_Image_2026_02_14_at_5_41_16_PM_(1).jpg" alt="Memory 4">
+        <img src="https://i.postimg.cc/mgY79Y1L/Whats_App_Image_2026_02_14_at_5_41_18_PM.jpg" alt="Memory 5">
+        <img src="https://i.postimg.cc/QVLW9CXT/Whats_App_Image_2026_02_14_at_5_41_18_PM_(1).jpg" alt="Memory 6">
+        </div>
+        <button class="btn btn-yes" style="margin-top:20px;" onclick="showSection(5)">Read My Letter ✉️</button>
+    </div>
+
+    <div id="section5" class="container hidden">
+        <h1>My Dearest Anha,</h1>
+        <div class="love-letter">
+            <p>To my beautiful রাগিণী,</p>
+            <p>My Dearest Anha,
+
+From the moment you walked into my life, everything changed. They say "Ragini" means a beautiful melody, and that is exactly what you are to me—the song my heart has been waiting to hear.
+
+Looking back at our memories—the way you look at me, the way we walk hand-in-hand through the park, and even the silly faces we make in photos—I realize how lucky I am. Every second with you feels like a gift I don't deserve but promise to cherish forever.
+
+You aren't just my Valentine; you are my peace, my laughter, and my home. I cannot imagine a single day without your smile or the warmth of your hand in mine.
+
+I love you more than words can ever capture on a screen.
+
+</p>
+            <p>Always yours,</p>
+            <p><strong>Ohim</strong></p>
+        </div>
+        <p>❤️ Happy Valentine's Day! ❤️</p>
+    </div>
+
+    <script>
+        function showSection(num) {
+            // Hide all containers
+            document.querySelectorAll('.container').forEach(div => div.classList.add('hidden'));
+            // Show the specific section
+            document.getElementById('section' + num).classList.remove('hidden');
+            window.scrollTo(0,0);
+        }
+
+        function tryAgain() {
+            const heading = document.getElementById('main-heading');
+            heading.innerText = "Wrong answer! Please try again... 😉";
+            heading.style.color = "orange";
+        }
+    </script>
+</body>
+</html>
